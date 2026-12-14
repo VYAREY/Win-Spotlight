@@ -11,7 +11,7 @@ A keyboard-driven launcher for Windows 11 in the style of macOS Spotlight. Press
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Dependencies](https://img.shields.io/badge/dependencies-1-brightgreen)
 ![Telemetry](https://img.shields.io/badge/telemetry-none-success)
-[![GitHub](https://img.shields.io/badge/GitHub-ENC3ll%2Fwin—spotlight-181717?logo=github&logoColor=white)](https://github.com/ENC3LL/win-spotlight)
+[![GitHub](https://img.shields.io/badge/GitHub-VYAREY%2Fwin—spotlight-181717?logo=github&logoColor=white)](https://github.com/VYAREY/win-spotlight)
 
 ## Overview
 <img width="788" height="108" alt="image" src="https://github.com/user-attachments/assets/701913a6-560d-4ce5-a83d-212daec4de5d" />
